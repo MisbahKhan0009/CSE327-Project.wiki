@@ -138,7 +138,93 @@ The "Othiti" hotel management system is a robust, integrated platform designed s
 - Expand the system's capabilities with advanced features such as AI-driven analytics and third-party integrations.
 - Establish "Othiti" as a leading hotel management system in the market, achieving a 30% market share within the hospitality sector.
 
+# Operating Environment of Hotel Management
 
+The operating environment of hotel management encompasses various factors that influence how hotels function and provide services. Here are some key elements:
+
+## 1. Economic Factors
+- **Market Demand:** Fluctuations in tourism and business travel affect occupancy rates.
+- **Pricing Strategies:** Competitive pricing based on demand and local events.
+
+## 2. Technological Advances
+- **Reservation Systems:** Online booking platforms and property management systems.
+- **Guest Experience Tech:** Mobile check-ins, smart room technologies, and chatbots for customer service.
+
+## 3. Regulatory Environment
+- **Health and Safety Regulations:** Compliance with local laws regarding hygiene and safety.
+- **Licensing and Permits:** Obtaining necessary permits for operation and services.
+
+## 4. Competitive Landscape
+- **Local Competitors:** Other hotels, hostels, and alternative accommodations like Airbnb.
+- **Branding and Reputation:** Importance of online reviews and brand loyalty.
+
+## 5. Social and Cultural Trends
+- **Guest Preferences:** Increasing demand for personalized experiences and sustainable practices.
+- **Cultural Sensitivity:** Understanding diverse customer backgrounds and needs.
+
+## 6. Human Resources
+- **Staffing:** Recruiting, training, and retaining skilled staff in a competitive labor market.
+- **Employee Engagement:** Creating a positive work environment to enhance service quality.
+
+## 7. Sustainability Practices
+- **Eco-Friendly Initiatives:** Implementing green practices to reduce environmental impact.
+- **Community Engagement:** Supporting local communities and sourcing products locally.
+
+## 8. Global Factors
+- **Travel Restrictions:** Impact of global events (e.g., pandemics) on travel and tourism.
+- **Cultural Exchange:** Opportunities for international guests to experience local culture.
+
+## 9. Marketing and Promotion
+- **Digital Marketing:** Utilizing social media and online advertising to reach potential guests.
+- **Loyalty Programs:** Encouraging repeat business through rewards and discounts.
+
+Understanding and adapting to these factors is crucial for effective hotel management, ensuring both operational efficiency and guest satisfaction.
+
+---
+
+# User Needs
+
+1. **Guest Preferences**
+   - **Personalization:** Tailoring services based on past stays, preferences for room type, amenities, and dining options.
+   - **Communication:** Offering easy ways for guests to communicate their needs or preferences before and during their stay.
+
+2. **Booking Experience**
+   - **User-Friendly Interface:** A seamless online booking process with clear information on rates, availability, and policies.
+   - **Mobile Accessibility:** Ensuring that the booking platform is mobile-friendly, allowing users to make reservations on the go.
+
+3. **Check-In and Check-Out Processes**
+   - **Efficiency:** Streamlined check-in/check-out procedures to minimize wait times, including mobile check-in options.
+   - **Flexibility:** Offering options for early check-in or late check-out when possible.
+
+4. **Amenities and Services**
+   - **Diverse Options:** Providing a variety of amenities (spa, gym, pool, dining) to cater to different guest needs.
+   - **Accessibility:** Ensuring that facilities are accessible for all guests, including those with disabilities.
+
+5. **Customer Support**
+   - **24/7 Availability:** Offering round-the-clock support for any guest inquiries or issues.
+   - **Multilingual Staff:** Having staff who can communicate in multiple languages to accommodate international guests.
+
+6. **Feedback Mechanism**
+   - **Surveys and Reviews:** Implementing tools for guests to share their feedback easily, both during and after their stay.
+   - **Responsive Management:** Actively addressing concerns and using feedback to improve services.
+
+7. **Safety and Security**
+   - **Health Protocols:** Ensuring cleanliness and safety measures are in place, especially post-pandemic.
+   - **Secure Environment:** Providing a safe environment with measures like keycard access and surveillance.
+
+8. **Loyalty Programs**
+   - **Rewards:** Creating loyalty programs that offer tangible benefits, encouraging repeat visits.
+   - **Exclusive Offers:** Providing special deals or perks for returning guests.
+
+9. **Sustainability Practices**
+   - **Eco-Friendly Options:** Implementing sustainable practices that appeal to environmentally conscious travelers.
+   - **Local Partnerships:** Collaborating with local businesses for eco-friendly products and services.
+
+10. **Technology Integration**
+    - **Smart Room Features:** Offering tech-savvy rooms with smart controls for lighting, temperature, and entertainment.
+    - **Mobile Apps:** Providing an app for guests to manage bookings, request services, and access information about the hotel.
+
+By focusing on these areas, hotel managers can better meet the diverse needs of their guests, enhance satisfaction, and foster loyalty.
 # Constraints
 
 Planning a scalable solution for the hotel, so it will be able to perform all tasks when the guest number is larger than expected. Also, we need to choose a perfect database and platform to ensure smooth performance. It is not possible to work on the website while it is in production, nor is it feasible to take it down from production at any time. Therefore, we need to complete the website on time. We must carefully manage our funds, as they are limited, ensuring proper allocation for development, hosting, and marketing. Furthermore, developers need access to all necessary hardware and software support to work effectively on the project.
