@@ -26,9 +26,9 @@
 ***
 #Othiti Introduction and Intended audience 
 
-## Introduction
+# 1 Introduction
 
-### 1.1 Purpose
+## 1.1 Purpose
 
 This document discusses Software Requirements for “Othiti,” a hotel management system for the Bangladeshi hospitality industry. "Othiti" can double as a booking and advertising engine, allowing hotels to easily manage guest reservations, check-ins and check-outs, room availability, and billings. On the other hand, “Othiti” will also allow guests to check room availability, select dates, and make reservations directly through the site. Additionally, it can attract new guests by showcasing all its services, facilities, and amenities.
 
@@ -49,13 +49,13 @@ This Software Requirements Specification (SRS) is made to serve a wide range of 
 The goal of the SRS is to foster a comprehensive understanding among all parties involved in the development, design, and use of the "Othiti" hotel management system by customizing the data specific to the needs of each group.
 
 
-# Othiti Hotel Management System (HMS) - Intended Use
+## 1.3 Othiti Hotel Management System (HMS) - Intended Use
 
 The Othiti Hotel Management System (HMS) is designed to cater to the unique needs of various stakeholders involved in the hotel’s operations, development, and investment. The system's purpose is to streamline hotel management processes, ensuring efficient and effective control over daily activities while offering guests a seamless and user-friendly experience.
 
-## User Groups and Their Functions
+### User Groups and Their Functions
 
-### 1. Hotel Administrators
+#### 1.3.1 Hotel Administrators
 Hotel Administrators are responsible for overseeing the smooth functioning of all hotel operations. The HMS will provide them with tools to:
 - **Manage staff access**: Control permissions and access rights for front desk, housekeeping, and other personnel based on their roles.
 - **Oversee reservations and bookings**: Track room availability in real time, manage bookings from multiple channels (direct, online, third-party agencies), and avoid overbooking issues.
@@ -64,7 +64,7 @@ Hotel Administrators are responsible for overseeing the smooth functioning of al
 
 **Key Functions for Administrators**: Access control, room inventory management, real-time data analytics, and guest satisfaction management.
 
-### 2. Business Analysts
+#### 1.3.2 Business Analysts
 Business Analysts use the HMS to understand the hotel's operational requirements and define business goals for improving service efficiency and profitability. The system will support them by providing:
 - **Detailed reports and data analytics**: Access to operational data like occupancy rates, revenue streams, and guest feedback, which are essential for decision-making.
 - **Monitoring trends**: Analyse guest behaviour patterns, peak booking periods, and financial data to optimise hotel operations and marketing strategies.
@@ -72,7 +72,7 @@ Business Analysts use the HMS to understand the hotel's operational requirements
 
 **Key Functions for Business Analysts**: Access to comprehensive reports, operational data analytics, and trend analysis tools.
 
-### 3. Project Managers (PMs)
+#### 1.3.3 Project Managers (PMs)
 Project Managers are responsible for ensuring that "Othiti" is developed, implemented, and maintained according to hotel requirements and timelines. They will use the system to:
 - **Oversee the development process**: Track progress, ensure alignment with business objectives, and communicate with developers and stakeholders.
 - **Monitor system performance**: Ensure the system runs smoothly during deployment, managing bug reports, feature requests, and system updates.
@@ -80,7 +80,7 @@ Project Managers are responsible for ensuring that "Othiti" is developed, implem
 
 **Key Functions for Project Managers**: Progress tracking, task management, system performance monitoring, and stakeholder communication.
 
-### 4. Marketing Staff
+#### 1.3.4 Marketing Staff
 Marketing staff will leverage "Othiti" to boost the hotel’s visibility and attract more guests. They will use features like:
 - **Advertising tools**: Promote special offers, discounts, and services across digital channels.
 - **Customer engagement features**: Use guest data to create targeted marketing campaigns, loyalty programs, and personalised promotions.
@@ -88,7 +88,7 @@ Marketing staff will leverage "Othiti" to boost the hotel’s visibility and att
 
 **Key Functions for Marketing Staff**: Customer data analysis, campaign management, loyalty programs, and targeted promotions.
 
-### 5. Developers
+#### 1.3.5 Developers
 Developers are responsible for building, maintaining, and improving "Othiti" to meet the hotel's evolving requirements. Their usage of the system includes:
 - **Building new features**: Implement functionalities like reservation systems, billing modules, and integration with third-party APIs (e.g., payment gateways, travel platforms).
 - **System integration**: Ensure smooth communication between different system components such as the front desk, housekeeping, and guest management.
@@ -96,7 +96,7 @@ Developers are responsible for building, maintaining, and improving "Othiti" to 
 
 **Key Functions for Developers**: Feature development, system integration, bug fixing, and performance optimization.
 
-### 6. Guests
+#### 1.3.6 Guests
 Guests will interact with "Othiti" primarily through a web or mobile interface, allowing them to:
 - **Make reservations**: Easily book rooms based on availability, view pricing, and manage their bookings.
 - **Explore hotel services**: View and book additional services like spa appointments, restaurant reservations, or special events.
@@ -105,147 +105,63 @@ Guests will interact with "Othiti" primarily through a web or mobile interface, 
 
 **Key Functions for Guests**: Room reservations, service booking, billing access, and self-check-in/check-out.
 
-### 7. Potential Investors
+#### 1.3.7 Potential Investors
 Potential Investors will use "Othiti" to assess the hotel’s scalability, operational efficiency, and long-term growth potential. They will focus on:
 - **System performance and scalability**: Reviewing how well the HMS supports current hotel operations and if it can scale with increased demand.
 - **Operational insights**: Access financial reports, guest satisfaction metrics, and occupancy data to determine profitability and return on investment.
 - **Market opportunities**: Identify potential markets for expansion or improvements to the HMS that could increase the hotel’s market competitiveness.
 
 **Key Functions for Investors**: System scalability evaluation, financial and operational data review, and market potential analysis.
-# Othiti Hotel Management System (HMS) - Product Scope
 
-## Overview
+## 1.4 Othiti Hotel Management System (HMS) - Product Scope
+
+### 1.4.1 Overview
 The "Othiti" hotel management system is a robust, integrated platform designed specifically for the hospitality industry. It aims to streamline hotel operations, enhance guest experiences, and improve business performance through a comprehensive suite of features tailored to the needs of various stakeholders, including hotel administrators, marketing staff, developers, and guests.
 
-## Benefits
+### 1.4.2 Benefits
 - **Operational Efficiency**: Automates and streamlines various hotel processes, reducing manual work and errors, thereby improving staff productivity.
 - **Enhanced Guest Experience**: Personalization features and a user-friendly interface increase guest satisfaction and loyalty, driving repeat business.
 - **Data-Driven Decision Making**: Robust reporting tools enable data analysis that supports strategic planning and operational improvements.
 - **Scalability**: The system is designed to grow with the hotel’s needs, allowing for easy integration of new features and services as the business expands.
 
-## Objectives
+### 1.4.3 Objectives
 - **Increase Revenue**: Utilise marketing features to attract new guests and retain existing ones through effective loyalty programs and promotions.
 - **Optimise Operations**: Streamline hotel management processes to reduce costs and improve service delivery.
 - **Improve Customer Satisfaction**: Enhance the guest experience through personalized services and efficient handling of requests and complaints.
 - **Support Business Growth**: Provide a scalable solution that adapts to the evolving needs of the hotel and supports future expansion.
 
-## Goals
-### Short-Term Goals (1-2 Years)
+### 1.4.4
+#### Short-Term Goals (1-2 Years)
 - Successfully launch the "Othiti" system in selected hotel locations and gather user feedback.
 - Achieve a 20% reduction in operational costs through automation and efficiency improvements.
 
-### Long-Term Goals (3-5 Years)
+#### Long-Term Goals (3-5 Years)
 - Expand the system's capabilities with advanced features such as AI-driven analytics and third-party integrations.
 - Establish "Othiti" as a leading hotel management system in the market, achieving a 30% market share within the hospitality sector.
 
-# Operating Environment of Hotel Management
-
-The operating environment of hotel management encompasses various factors that influence how hotels function and provide services. Here are some key elements:
-
-## 1. Economic Factors
-- **Market Demand:** Fluctuations in tourism and business travel affect occupancy rates.
-- **Pricing Strategies:** Competitive pricing based on demand and local events.
-
-## 2. Technological Advances
-- **Reservation Systems:** Online booking platforms and property management systems.
-- **Guest Experience Tech:** Mobile check-ins, smart room technologies, and chatbots for customer service.
-
-## 3. Regulatory Environment
-- **Health and Safety Regulations:** Compliance with local laws regarding hygiene and safety.
-- **Licensing and Permits:** Obtaining necessary permits for operation and services.
-
-## 4. Competitive Landscape
-- **Local Competitors:** Other hotels, hostels, and alternative accommodations like Airbnb.
-- **Branding and Reputation:** Importance of online reviews and brand loyalty.
-
-## 5. Social and Cultural Trends
-- **Guest Preferences:** Increasing demand for personalized experiences and sustainable practices.
-- **Cultural Sensitivity:** Understanding diverse customer backgrounds and needs.
-
-## 6. Human Resources
-- **Staffing:** Recruiting, training, and retaining skilled staff in a competitive labor market.
-- **Employee Engagement:** Creating a positive work environment to enhance service quality.
-
-## 7. Sustainability Practices
-- **Eco-Friendly Initiatives:** Implementing green practices to reduce environmental impact.
-- **Community Engagement:** Supporting local communities and sourcing products locally.
-
-## 8. Global Factors
-- **Travel Restrictions:** Impact of global events (e.g., pandemics) on travel and tourism.
-- **Cultural Exchange:** Opportunities for international guests to experience local culture.
-
-## 9. Marketing and Promotion
-- **Digital Marketing:** Utilizing social media and online advertising to reach potential guests.
-- **Loyalty Programs:** Encouraging repeat business through rewards and discounts.
-
-Understanding and adapting to these factors is crucial for effective hotel management, ensuring both operational efficiency and guest satisfaction.
 
 ---
 
-# User Needs
-
-1. **Guest Preferences**
-   - **Personalization:** Tailoring services based on past stays, preferences for room type, amenities, and dining options.
-   - **Communication:** Offering easy ways for guests to communicate their needs or preferences before and during their stay.
-
-2. **Booking Experience**
-   - **User-Friendly Interface:** A seamless online booking process with clear information on rates, availability, and policies.
-   - **Mobile Accessibility:** Ensuring that the booking platform is mobile-friendly, allowing users to make reservations on the go.
-
-3. **Check-In and Check-Out Processes**
-   - **Efficiency:** Streamlined check-in/check-out procedures to minimize wait times, including mobile check-in options.
-   - **Flexibility:** Offering options for early check-in or late check-out when possible.
-
-4. **Amenities and Services**
-   - **Diverse Options:** Providing a variety of amenities (spa, gym, pool, dining) to cater to different guest needs.
-   - **Accessibility:** Ensuring that facilities are accessible for all guests, including those with disabilities.
-
-5. **Customer Support**
-   - **24/7 Availability:** Offering round-the-clock support for any guest inquiries or issues.
-   - **Multilingual Staff:** Having staff who can communicate in multiple languages to accommodate international guests.
-
-6. **Feedback Mechanism**
-   - **Surveys and Reviews:** Implementing tools for guests to share their feedback easily, both during and after their stay.
-   - **Responsive Management:** Actively addressing concerns and using feedback to improve services.
-
-7. **Safety and Security**
-   - **Health Protocols:** Ensuring cleanliness and safety measures are in place, especially post-pandemic.
-   - **Secure Environment:** Providing a safe environment with measures like keycard access and surveillance.
-
-8. **Loyalty Programs**
-   - **Rewards:** Creating loyalty programs that offer tangible benefits, encouraging repeat visits.
-   - **Exclusive Offers:** Providing special deals or perks for returning guests.
-
-9. **Sustainability Practices**
-   - **Eco-Friendly Options:** Implementing sustainable practices that appeal to environmentally conscious travelers.
-   - **Local Partnerships:** Collaborating with local businesses for eco-friendly products and services.
-
-10. **Technology Integration**
-    - **Smart Room Features:** Offering tech-savvy rooms with smart controls for lighting, temperature, and entertainment.
-    - **Mobile Apps:** Providing an app for guests to manage bookings, request services, and access information about the hotel.
-
-By focusing on these areas, hotel managers can better meet the diverse needs of their guests, enhance satisfaction, and foster loyalty.
-
-# 1.5 Risk Definitions
+## 1.5 Risk Definitions
 
 The Software Requirement Specification of this Hotel Management System highlights potential risks that may impact user experience, security, and system efficiency. Identifying and mitigating these risks ensures the smooth functioning of the system.
 
-## 1.5.1 User Inactivity
+### 1.5.1 User Inactivity
 Risk that hotel guests or staff may not actively engage with the system, leading to outdated booking information or missed notifications, potentially reducing system efficiency and user satisfaction.
 
-## 1.5.2 System Downtime
+### 1.5.2 System Downtime
 Risk that the system may experience downtime due to technical issues, resulting in loss of booking opportunities, hindered check-ins/check-outs, and overall user frustration.
 
-## 1.5.3 Data Security Breach
+### 1.5.3 Data Security Breach
 Risk of unauthorized access or data breaches, which could compromise sensitive user information, including payment details and personal data, threatening the system's integrity and user trust.
 
-## 1.5.4 Inaccurate Data Entry
+### 1.5.4 Inaccurate Data Entry
 Risk that users (guests or staff) may enter incorrect information (e.g., booking dates, personal details), leading to errors in reservations, billing, or feedback, affecting the overall service quality.
 
-## 1.5.5 Changing User Requirements
+### 1.5.5 Changing User Requirements
 Risk that evolving guest preferences or hotel service updates might not be promptly integrated into the system, potentially causing misalignment between user needs and system functionality.
 
-## 1.5.6 Network Issues
+### 1.5.6 Network Issues
 Risk that unreliable internet connectivity may disrupt access to the system, affecting booking processes, check-in/check-out procedures, and user feedback submission, leading to operational delays.
 
 ---
@@ -270,13 +186,99 @@ The Hotel Management System is designed to cater to two primary user classes: Ad
 - Can provide feedback on their experience and request refunds if needed.
 - Has access to billing details, a bill calculator, and payment options to complete transactions related to their stay.
 
-# Constraints
+## 2.2 User Needs
+
+### 2.2.1 **Guest Preferences**
+   - **Personalization:** Tailoring services based on past stays, preferences for room type, amenities, and dining options.
+   - **Communication:** Offering easy ways for guests to communicate their needs or preferences before and during their stay.
+
+### 2.2.2 **Booking Experience**
+   - **User-Friendly Interface:** A seamless online booking process with clear information on rates, availability, and policies.
+   - **Mobile Accessibility:** Ensuring that the booking platform is mobile-friendly, allowing users to make reservations on the go.
+
+### 2.2.3 **Check-In and Check-Out Processes**
+   - **Efficiency:** Streamlined check-in/check-out procedures to minimize wait times, including mobile check-in options.
+   - **Flexibility:** Offering options for early check-in or late check-out when possible.
+
+### 2.2.4 **Amenities and Services**
+   - **Diverse Options:** Providing a variety of amenities (spa, gym, pool, dining) to cater to different guest needs.
+   - **Accessibility:** Ensuring that facilities are accessible for all guests, including those with disabilities.
+
+### 2.2.5 **Customer Support**
+   - **24/7 Availability:** Offering round-the-clock support for any guest inquiries or issues.
+   - **Multilingual Staff:** Having staff who can communicate in multiple languages to accommodate international guests.
+
+### 2.2.6 **Feedback Mechanism**
+   - **Surveys and Reviews:** Implementing tools for guests to share their feedback easily, both during and after their stay.
+   - **Responsive Management:** Actively addressing concerns and using feedback to improve services.
+
+### 2.2.7 **Safety and Security**
+   - **Health Protocols:** Ensuring cleanliness and safety measures are in place, especially post-pandemic.
+   - **Secure Environment:** Providing a safe environment with measures like keycard access and surveillance.
+
+### 2.2.8 **Loyalty Programs**
+   - **Rewards:** Creating loyalty programs that offer tangible benefits, encouraging repeat visits.
+   - **Exclusive Offers:** Providing special deals or perks for returning guests.
+
+### 2.2.9 **Sustainability Practices**
+   - **Eco-Friendly Options:** Implementing sustainable practices that appeal to environmentally conscious travelers.
+   - **Local Partnerships:** Collaborating with local businesses for eco-friendly products and services.
+
+### 2.2.10 **Technology Integration**
+    - **Smart Room Features:** Offering tech-savvy rooms with smart controls for lighting, temperature, and entertainment.
+    - **Mobile Apps:** Providing an app for guests to manage bookings, request services, and access information about the hotel.
+
+By focusing on these areas, hotel managers can better meet the diverse needs of their guests, enhance satisfaction, and foster loyalty.
+
+## 2.3 Operating Environment of Hotel Management
+
+The operating environment of hotel management encompasses various factors that influence how hotels function and provide services. Here are some key elements:
+
+### 2.3.1 Economic Factors
+- **Market Demand:** Fluctuations in tourism and business travel affect occupancy rates.
+- **Pricing Strategies:** Competitive pricing based on demand and local events.
+
+### 2.3.2 Technological Advances
+- **Reservation Systems:** Online booking platforms and property management systems.
+- **Guest Experience Tech:** Mobile check-ins, smart room technologies, and chatbots for customer service.
+
+### 2.3.3 Regulatory Environment
+- **Health and Safety Regulations:** Compliance with local laws regarding hygiene and safety.
+- **Licensing and Permits:** Obtaining necessary permits for operation and services.
+
+### 2.3.4 Competitive Landscape
+- **Local Competitors:** Other hotels, hostels, and alternative accommodations like Airbnb.
+- **Branding and Reputation:** Importance of online reviews and brand loyalty.
+
+### 2.3.5 Social and Cultural Trends
+- **Guest Preferences:** Increasing demand for personalized experiences and sustainable practices.
+- **Cultural Sensitivity:** Understanding diverse customer backgrounds and needs.
+
+### 2.3.6 Human Resources
+- **Staffing:** Recruiting, training, and retaining skilled staff in a competitive labor market.
+- **Employee Engagement:** Creating a positive work environment to enhance service quality.
+
+### 2.3.7 Sustainability Practices
+- **Eco-Friendly Initiatives:** Implementing green practices to reduce environmental impact.
+- **Community Engagement:** Supporting local communities and sourcing products locally.
+
+### 2.3.8 Global Factors
+- **Travel Restrictions:** Impact of global events (e.g., pandemics) on travel and tourism.
+- **Cultural Exchange:** Opportunities for international guests to experience local culture.
+
+### 2.3.9 Marketing and Promotion
+- **Digital Marketing:** Utilizing social media and online advertising to reach potential guests.
+- **Loyalty Programs:** Encouraging repeat business through rewards and discounts.
+
+Understanding and adapting to these factors is crucial for effective hotel management, ensuring both operational efficiency and guest satisfaction.
+
+## 2.4 Constraints
 
 Planning a scalable solution for the hotel, so it will be able to perform all tasks when the guest number is larger than expected. Also, we need to choose a perfect database and platform to ensure smooth performance. It is not possible to work on the website while it is in production, nor is it feasible to take it down from production at any time. Therefore, we need to complete the website on time. We must carefully manage our funds, as they are limited, ensuring proper allocation for development, hosting, and marketing. Furthermore, developers need access to all necessary hardware and software support to work effectively on the project.
 
 ***
 
-# Assumptions
+## 2.5 Assumptions
 
 We assume that both administrators and guests will be actively engaged with the platform, performing tasks such as managing bookings, checking room availability, and handling transactions. It is expected that guests will have a basic understanding of how to navigate the system for tasks like making reservations and managing their stay, and that administrators will possess the necessary skills and authority to manage the system efficiently. We also assume that the Software Requirements Specification (SRS) has been designed to meet the specific needs of all stakeholders involved in the project, including developers, testers, administrators, and guests. Finally, we assume that all users will have reliable internet connectivity and access to a browser on their devices for the smooth operation of the system.
 
