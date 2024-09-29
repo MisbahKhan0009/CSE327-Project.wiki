@@ -24,6 +24,31 @@
 
 
 ***
+#Othiti Introduction and Intended audience 
+
+Introduction
+1.1 Purpose
+This document discusses Software Requirements for “Othiti”, a hotel management system for the Bangladeshi hospitality industry. "Othiti" can double as a booking and advertising engine, allowing hotels to easily manage guest reservations, check-ins and check-outs, room availability, and billings. On the other hand, “Othiti” will also allow guests to check room availability, select dates, and make reservations directly through the site. Additionally, it can attract new guests by showcasing all its services, facilities, and amenities. This system is designed to make life easier for hotel staff and speed up the booking process for a Hotel guest. It plans to achieve this by digitizing and automating the process of room allocations, reservations, billings, and feedback collection from customers ( to better the customer experience). “Othiti” exists to ease service in hotels worldwide by removing the day-to-day hassles and frictions in their systems so they can do what they do best; host guests.
+
+1.2 Intended Audience
+This Software Requirements Specification (SRS) is made to serve a wide range of individuals engaged in the development, design, and usage of a hotel management system specific to the hospitality sector. The key targeted groups are -
+
+Hotel Administrators: Manages hotel operations, and manages access of staff to utilize the system for reservations, billing, and guest management.
+
+Business Analysts: Who are responsible to understand and define the business requirements for managing a hotel.
+
+Project Managers (PMs): Oversee the development and implementation of the "Othiti" system.	
+	
+Marketing Staff: Responsible for utilizing the advertising features to promote the hotel and increase its customer base.
+												
+Developers: building, coding, integrating systems and delivering features.
+
+Guests: interact with the platform to utilize the reservation and discover the services provided by the hotel.													
+Potential Investors: Interested in understanding the project’s limitations, scalability, market potential, and long-term value to invest.
+
+The goal of the SRS is to foster a comprehensive understanding among all parties involved in the development, design, and use of the "Othiti" hotel management system by customizing the data specific to the needs of each group. 
+
+
 # Othiti Hotel Management System (HMS) - Intended Use
 
 The Othiti Hotel Management System (HMS) is designed to cater to the unique needs of various stakeholders involved in the hotel’s operations, development, and investment. The system's purpose is to streamline hotel management processes, ensuring efficient and effective control over daily activities while offering guests a seamless and user-friendly experience.
