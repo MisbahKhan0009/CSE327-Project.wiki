@@ -225,6 +225,49 @@ Understanding and adapting to these factors is crucial for effective hotel manag
     - **Mobile Apps:** Providing an app for guests to manage bookings, request services, and access information about the hotel.
 
 By focusing on these areas, hotel managers can better meet the diverse needs of their guests, enhance satisfaction, and foster loyalty.
+
+## 1.5 Risk Definitions
+
+The Software Requirement Specification of this Hotel Management System highlights potential risks that may impact user experience, security, and system efficiency. Identifying and mitigating these risks ensures the smooth functioning of the system.
+
+### 1.5.1 User Inactivity
+Risk that hotel guests or staff may not actively engage with the system, leading to outdated booking information or missed notifications, potentially reducing system efficiency and user satisfaction.
+
+### 1.5.2 System Downtime
+Risk that the system may experience downtime due to technical issues, resulting in loss of booking opportunities, hindered check-ins/check-outs, and overall user frustration.
+
+### 1.5.3 Data Security Breach
+Risk of unauthorized access or data breaches, which could compromise sensitive user information, including payment details and personal data, threatening the system's integrity and user trust.
+
+### 1.5.4 Inaccurate Data Entry
+Risk that users (guests or staff) may enter incorrect information (e.g., booking dates, personal details), leading to errors in reservations, billing, or feedback, affecting the overall service quality.
+
+### 1.5.5 Changing User Requirements
+Risk that evolving guest preferences or hotel service updates might not be promptly integrated into the system, potentially causing misalignment between user needs and system functionality.
+
+### 1.5.6 Network Issues
+Risk that unreliable internet connectivity may disrupt access to the system, affecting booking processes, check-in/check-out procedures, and user feedback submission, leading to operational delays.
+
+---
+
+## 2.1 User Classes and Characteristics
+
+The Hotel Management System is designed to cater to two primary user classes: Admin and Guest, each with distinct roles and access to specific functionalities.
+
+### 2.1.1 User Class: Administrators
+**Characteristics**:
+- Has complete access to the system's features and functionalities, including managing room availability, amenities, and event details.
+- Can monitor and manage guest reservations, billing, refunds, and feedback to ensure smooth operations.
+- Responsible for maintaining the integrity and security of the platform, including handling user data and resolving technical issues.
+- Utilizes the admin dashboard to oversee system activities, track reservations, and update room/event details.
+
+### 2.1.2 User Class: Guests
+**Characteristics**:
+- Can register, log in, and access a personalized guest dashboard for managing their stay.
+- Able to make reservations, compare available rooms, and view details about amenities and events offered by the hotel.
+- Can provide feedback on their experience and request refunds if needed.
+- Has access to billing details, a bill calculator, and payment options to complete transactions related to their stay.
+
 # Constraints
 
 Planning a scalable solution for the hotel, so it will be able to perform all tasks when the guest number is larger than expected. Also, we need to choose a perfect database and platform to ensure smooth performance. It is not possible to work on the website while it is in production, nor is it feasible to take it down from production at any time. Therefore, we need to complete the website on time. We must carefully manage our funds, as they are limited, ensuring proper allocation for development, hosting, and marketing. Furthermore, developers need access to all necessary hardware and software support to work effectively on the project.
