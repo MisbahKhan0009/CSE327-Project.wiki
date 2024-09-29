@@ -24,6 +24,69 @@
 
 
 ***
+# Othiti Hotel Management System (HMS) - Intended Use
+
+The Othiti Hotel Management System (HMS) is designed to cater to the unique needs of various stakeholders involved in the hotel’s operations, development, and investment. The system's purpose is to streamline hotel management processes, ensuring efficient and effective control over daily activities while offering guests a seamless and user-friendly experience.
+
+## User Groups and Their Functions
+
+### 1. Hotel Administrators
+Hotel Administrators are responsible for overseeing the smooth functioning of all hotel operations. The HMS will provide them with tools to:
+- **Manage staff access**: Control permissions and access rights for front desk, housekeeping, and other personnel based on their roles.
+- **Oversee reservations and bookings**: Track room availability in real time, manage bookings from multiple channels (direct, online, third-party agencies), and avoid overbooking issues.
+- **Monitor guest management**: Access guest profiles, preferences, and stay history to ensure personalized service.
+- **Billing and invoicing**: Review, approve, and handle guest billing and payments, ensuring accurate financial transactions and reporting.
+
+**Key Functions for Administrators**: Access control, room inventory management, real-time data analytics, and guest satisfaction management.
+
+### 2. Business Analysts
+Business Analysts use the HMS to understand the hotel's operational requirements and define business goals for improving service efficiency and profitability. The system will support them by providing:
+- **Detailed reports and data analytics**: Access to operational data like occupancy rates, revenue streams, and guest feedback, which are essential for decision-making.
+- **Monitoring trends**: Analyse guest behaviour patterns, peak booking periods, and financial data to optimise hotel operations and marketing strategies.
+- **Identifying business opportunities**: Use data to recommend new services, pricing strategies, or operational improvements to increase profitability.
+
+**Key Functions for Business Analysts**: Access to comprehensive reports, operational data analytics, and trend analysis tools.
+
+### 3. Project Managers (PMs)
+Project Managers are responsible for ensuring that "Othiti" is developed, implemented, and maintained according to hotel requirements and timelines. They will use the system to:
+- **Oversee the development process**: Track progress, ensure alignment with business objectives, and communicate with developers and stakeholders.
+- **Monitor system performance**: Ensure the system runs smoothly during deployment, managing bug reports, feature requests, and system updates.
+- **Coordinate with stakeholders**: Keep administrators, business analysts, and developers informed of project milestones, deadlines, and system enhancements.
+
+**Key Functions for Project Managers**: Progress tracking, task management, system performance monitoring, and stakeholder communication.
+
+### 4. Marketing Staff
+Marketing staff will leverage "Othiti" to boost the hotel’s visibility and attract more guests. They will use features like:
+- **Advertising tools**: Promote special offers, discounts, and services across digital channels.
+- **Customer engagement features**: Use guest data to create targeted marketing campaigns, loyalty programs, and personalised promotions.
+- **Revenue tracking**: Analyse the success of marketing campaigns by linking them to bookings, occupancy rates, and revenue increases.
+
+**Key Functions for Marketing Staff**: Customer data analysis, campaign management, loyalty programs, and targeted promotions.
+
+### 5. Developers
+Developers are responsible for building, maintaining, and improving "Othiti" to meet the hotel's evolving requirements. Their usage of the system includes:
+- **Building new features**: Implement functionalities like reservation systems, billing modules, and integration with third-party APIs (e.g., payment gateways, travel platforms).
+- **System integration**: Ensure smooth communication between different system components such as the front desk, housekeeping, and guest management.
+- **Testing and troubleshooting**: Monitor and resolve any technical issues, ensuring system stability and security.
+
+**Key Functions for Developers**: Feature development, system integration, bug fixing, and performance optimization.
+
+### 6. Guests
+Guests will interact with "Othiti" primarily through a web or mobile interface, allowing them to:
+- **Make reservations**: Easily book rooms based on availability, view pricing, and manage their bookings.
+- **Explore hotel services**: View and book additional services like spa appointments, restaurant reservations, or special events.
+- **Self-check-in/check-out**: Reduce wait times by allowing guests to check-in and check-out digitally.
+- **Access bills and payments**: View and settle bills using various payment methods, track previous stays, and review service charges.
+
+**Key Functions for Guests**: Room reservations, service booking, billing access, and self-check-in/check-out.
+
+### 7. Potential Investors
+Potential Investors will use "Othiti" to assess the hotel’s scalability, operational efficiency, and long-term growth potential. They will focus on:
+- **System performance and scalability**: Reviewing how well the HMS supports current hotel operations and if it can scale with increased demand.
+- **Operational insights**: Access financial reports, guest satisfaction metrics, and occupancy data to determine profitability and return on investment.
+- **Market opportunities**: Identify potential markets for expansion or improvements to the HMS that could increase the hotel’s market competitiveness.
+
+**Key Functions for Investors**: System scalability evaluation, financial and operational data review, and market potential analysis.
 
 
 # Constraints
