@@ -226,29 +226,31 @@ Understanding and adapting to these factors is crucial for effective hotel manag
 
 By focusing on these areas, hotel managers can better meet the diverse needs of their guests, enhance satisfaction, and foster loyalty.
 
-## 1.5 Risk Definitions
+# 1.5 Risk Definitions
 
 The Software Requirement Specification of this Hotel Management System highlights potential risks that may impact user experience, security, and system efficiency. Identifying and mitigating these risks ensures the smooth functioning of the system.
 
-### 1.5.1 User Inactivity
+## 1.5.1 User Inactivity
 Risk that hotel guests or staff may not actively engage with the system, leading to outdated booking information or missed notifications, potentially reducing system efficiency and user satisfaction.
 
-### 1.5.2 System Downtime
+## 1.5.2 System Downtime
 Risk that the system may experience downtime due to technical issues, resulting in loss of booking opportunities, hindered check-ins/check-outs, and overall user frustration.
 
-### 1.5.3 Data Security Breach
+## 1.5.3 Data Security Breach
 Risk of unauthorized access or data breaches, which could compromise sensitive user information, including payment details and personal data, threatening the system's integrity and user trust.
 
-### 1.5.4 Inaccurate Data Entry
+## 1.5.4 Inaccurate Data Entry
 Risk that users (guests or staff) may enter incorrect information (e.g., booking dates, personal details), leading to errors in reservations, billing, or feedback, affecting the overall service quality.
 
-### 1.5.5 Changing User Requirements
+## 1.5.5 Changing User Requirements
 Risk that evolving guest preferences or hotel service updates might not be promptly integrated into the system, potentially causing misalignment between user needs and system functionality.
 
-### 1.5.6 Network Issues
+## 1.5.6 Network Issues
 Risk that unreliable internet connectivity may disrupt access to the system, affecting booking processes, check-in/check-out procedures, and user feedback submission, leading to operational delays.
 
 ---
+
+# 2 Overall Description
 
 ## 2.1 User Classes and Characteristics
 
