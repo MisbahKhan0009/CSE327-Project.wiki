@@ -49,7 +49,7 @@ This Software Requirements Specification (SRS) is made to serve a wide range of 
 The goal of the SRS is to foster a comprehensive understanding among all parties involved in the development, design, and use of the "Othiti" hotel management system by customizing the data specific to the needs of each group.
 
 
-## 1.3 Othiti Hotel Management System (HMS) - Intended Use
+## 1.3 Intended Use
 
 The Othiti Hotel Management System (HMS) is designed to cater to the unique needs of various stakeholders involved in the hotel’s operations, development, and investment. The system's purpose is to streamline hotel management processes, ensuring efficient and effective control over daily activities while offering guests a seamless and user-friendly experience.
 
@@ -113,7 +113,7 @@ Potential Investors will use "Othiti" to assess the hotel’s scalability, opera
 
 **Key Functions for Investors**: System scalability evaluation, financial and operational data review, and market potential analysis.
 
-## 1.4 Othiti Hotel Management System (HMS) - Product Scope
+## 1.4 Product Scope
 
 ### 1.4.1 Overview
 The "Othiti" hotel management system is a robust, integrated platform designed specifically for the hospitality industry. It aims to streamline hotel operations, enhance guest experiences, and improve business performance through a comprehensive suite of features tailored to the needs of various stakeholders, including hotel administrators, marketing staff, developers, and guests.
