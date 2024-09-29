@@ -112,6 +112,31 @@ Potential Investors will use "Othiti" to assess the hotel’s scalability, opera
 - **Market opportunities**: Identify potential markets for expansion or improvements to the HMS that could increase the hotel’s market competitiveness.
 
 **Key Functions for Investors**: System scalability evaluation, financial and operational data review, and market potential analysis.
+# Othiti Hotel Management System (HMS) - Product Scope
+
+## Overview
+The "Othiti" hotel management system is a robust, integrated platform designed specifically for the hospitality industry. It aims to streamline hotel operations, enhance guest experiences, and improve business performance through a comprehensive suite of features tailored to the needs of various stakeholders, including hotel administrators, marketing staff, developers, and guests.
+
+## Benefits
+- **Operational Efficiency**: Automates and streamlines various hotel processes, reducing manual work and errors, thereby improving staff productivity.
+- **Enhanced Guest Experience**: Personalization features and a user-friendly interface increase guest satisfaction and loyalty, driving repeat business.
+- **Data-Driven Decision Making**: Robust reporting tools enable data analysis that supports strategic planning and operational improvements.
+- **Scalability**: The system is designed to grow with the hotel’s needs, allowing for easy integration of new features and services as the business expands.
+
+## Objectives
+- **Increase Revenue**: Utilise marketing features to attract new guests and retain existing ones through effective loyalty programs and promotions.
+- **Optimise Operations**: Streamline hotel management processes to reduce costs and improve service delivery.
+- **Improve Customer Satisfaction**: Enhance the guest experience through personalized services and efficient handling of requests and complaints.
+- **Support Business Growth**: Provide a scalable solution that adapts to the evolving needs of the hotel and supports future expansion.
+
+## Goals
+### Short-Term Goals (1-2 Years)
+- Successfully launch the "Othiti" system in selected hotel locations and gather user feedback.
+- Achieve a 20% reduction in operational costs through automation and efficiency improvements.
+
+### Long-Term Goals (3-5 Years)
+- Expand the system's capabilities with advanced features such as AI-driven analytics and third-party integrations.
+- Establish "Othiti" as a leading hotel management system in the market, achieving a 30% market share within the hospitality sector.
 
 
 # Constraints
