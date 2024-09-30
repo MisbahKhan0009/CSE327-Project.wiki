@@ -475,6 +475,52 @@ As a Hotel Event Coordinator, I want to manage events efficiently within the hot
 - The system should provide a customer-facing interface for clients to request events, view available venues, and see preliminary pricing.
 
 
+### 3.1.7 User Dashboard
+
+As a Guest, I want to access a personalized dashboard, so that I can view and manage my reservations, billing information, and other relevant details about my stay.
+
+#### Success:
+- Upon login, the Guest is directed to the User Dashboard, displaying current reservation details (room type, check-in/check-out dates, and booking status).
+- The dashboard provides options to update personal information, view billing history, and check available amenities.
+- Users can access a summary of past reservations and provide feedback for completed stays.
+- If the user has no active reservations, the dashboard displays relevant options for making a new reservation.
+
+#### Failure:
+- If the system encounters an error, a message is displayed to the user indicating, "Unable to retrieve dashboard information. Please try again later."
+- In case of unauthorized access attempts, the user is redirected to the login page.
+
+---
+
+### 3.1.8 Amenities Management
+
+As an Admin, I want to manage hotel amenities, so that guests can access up-to-date information about available amenities during their stay.
+
+#### Success:
+- Admin can add, edit, or remove amenities through the admin dashboard, ensuring guests have access to accurate information.
+- The system displays all available amenities, including descriptions, images, and availability status, in the user dashboard.
+- Changes made by the Admin are immediately reflected on the guest-facing side, ensuring real-time updates.
+
+#### Failure:
+- If an error occurs during the updating of amenities, the system displays a notification: "Error updating amenities. Please try again."
+- Unauthorized attempts to access the amenities management feature result in the user being redirected to the login page.
+
+---
+
+### 3.1.9 User Feedback
+
+As a Guest, I want to provide feedback on my stay, so that I can share my experience and help the hotel improve its services.
+
+#### Success:
+- Guests can access a feedback form through the User Dashboard, allowing them to rate different aspects of their stay (room cleanliness, staff service, amenities) using a star-rating system.
+- Guests can submit additional comments or suggestions through a text box.
+- Feedback submitted by guests is stored in the system and accessible by the Admin for review and service improvement.
+- The system confirms successful submission of feedback with a message: "Thank you for your feedback."
+
+#### Failure:
+- If there is an issue submitting feedback, a message displays: "Unable to submit feedback. Please try again later."
+- Attempts to submit feedback without a valid reservation prompt an alert: "Feedback can only be submitted for completed stays."
+
+
 ## 3.2 Non-Functional Requirements
 
 ### 3.2.1 Performance Requirements
