@@ -284,7 +284,44 @@ We assume that both administrators and guests will be actively engaged with the 
 # 3 Requirements
 ## 3.1 Functional Requirements
 ### 3.1.1 Registration 
-### 3.1.2 Login 
+
+### 3.1.2 Login # User Story for the Login Function :
+
+## User Story
+As a user (whether hotel staff, administrator, or guest), I want to securely log in to the Hotel Management System so that I can access my specific dashboard, view information, and perform my assigned tasks based on my role.
+
+## Functional Requirements
+
+### 1. User Authentication
+- The system must provide a secure login page where users enter their username and password.
+- The system should authenticate users by checking the credentials against the stored user data in the database.
+- Users should be given the option to reset their password in case they forget it by providing a registered email address or phone number.
+
+### 2. Role-Based Access Control (RBAC)
+- Upon successful login, users must be directed to their role-specific dashboard (e.g., administrators, front desk staff, guests, housekeeping, etc.).
+- The system must restrict access to specific features and data based on the user’s role. For example:
+  - Hotel Administrators can access all modules (reservations, billing, reports, etc.).
+  - Guests can only access their reservation and billing details.
+  - Housekeeping can only view room statuses and updates.
+
+### 3. Session Management
+- The system must maintain a user’s session for a set duration (e.g., 30 minutes) after login, ensuring that they remain logged in without re-authenticating during that time unless manually logged out.
+- The system must automatically log out users after a period of inactivity (configurable).
+
+### 4. Multi-Factor Authentication (Optional for High-Security Systems)
+- To increase security, the system should support multi-factor authentication (MFA) where users are required to enter a one-time password (OTP) sent to their registered phone or email in addition to their username and password.
+
+### 5. Login Attempt Restrictions
+- The system must lock the account after five failed login attempts within a set period (e.g., 15 minutes) and prompt the user to either wait for a specific time or reset their password.
+- An admin must be notified if there are repeated failed login attempts on sensitive accounts (e.g., administrators or managers).
+
+### 6. Forgot Password Functionality
+- The user must be able to recover their account via an email-based password recovery process or a security question, ensuring the ability to reset their password without contacting support.
+
+### 7. Logout Option
+- Users must be able to log out manually from any page via a visible logout button.
+- Upon logout, the system should terminate the user session and redirect them to the login page.
+
 
 ### 3.1.3 Room Reservation
 
