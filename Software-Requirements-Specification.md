@@ -54,7 +54,7 @@ The goal of the SRS is to foster a comprehensive understanding among all parties
 
 The Othiti Hotel Management System (HMS) is designed to cater to the unique needs of various stakeholders involved in the hotel’s operations, development, and investment. The system's purpose is to streamline hotel management processes, ensuring efficient and effective control over daily activities while offering guests a seamless and user-friendly experience.
 
-### User Groups and Their Functions
+**User Groups and Their Functions**
 
 #### 1.3.1 Hotel Administrators
 Hotel Administrators are responsible for overseeing the smooth functioning of all hotel operations. The HMS will provide them with tools to:
@@ -435,7 +435,7 @@ As a **user** (whether hotel staff, administrator, or guest), I want to securely
 
 As a **hotel manager**,   want to easily manage room availability and reservations,   so that, I can optimize room occupancy and provide excellent service to my guests.
 
-### Acceptance Criteria:
+**Acceptance Criteria:**
 1. **View Room Availability:**
    - The system must display a calendar view of room availability.
    - Users can filter by date, room type, and occupancy.
@@ -462,7 +462,7 @@ As a **hotel manager**,   want to easily manage room availability and reservatio
 7. **User Roles:**
    - Different roles (e.g., admin, front desk staff) have appropriate access levels to manage reservations.
 
-### User Interaction Flow:
+**User Interaction Flow:**
 1. The manager logs into the reservation system.
 2. The manager navigates to the availability calendar to check current room status.
 3. Upon identifying an available room, the manager initiates the reservation process by entering guest information.
@@ -473,7 +473,7 @@ As a **hotel manager**,   want to easily manage room availability and reservatio
 
 
 ### 3.1.6 Event Management 
-#### 1. Event Creation and Management
+**1. Event Creation and Management**
 - The system must allow the event coordinator to create new events, including fields for:
   - Event name
   - Date
@@ -484,7 +484,7 @@ As a **hotel manager**,   want to easily manage room availability and reservatio
   - Special requirements (e.g., catering, audiovisual)
 - The coordinator should be able to edit and delete existing events.
 
-#### 2. Venue Management
+**2. Venue Management**
 - The system should enable the coordinator to select available venues within the hotel for each event.
 - It must check the venue's availability based on the event date and time.
 
@@ -492,30 +492,30 @@ As a **hotel manager**,   want to easily manage room availability and reservatio
 - The system must allow the coordinator to allocate resources (e.g., staff, equipment) to each event.
 - It should provide an overview of resource availability and potential conflicts.
 
-#### 4. Budget Management
+**4. Budget Management**
 - The system must include a budgeting tool to help the coordinator estimate costs related to each event, including venue rental, catering, and additional services.
 
-#### 5. Notifications and Reminders
+**5. Notifications and Reminders**
 - The system should send automated notifications and reminders to relevant staff about upcoming events, changes, or additional requirements.
 
-#### 6. Reporting and Analytics
+**6. Reporting and Analytics**
 - The system must generate reports on past events, including attendance, revenue, and customer feedback, to inform future planning.
 
-#### 7. Customer Interface
+**7. Customer Interface**
 - The system should provide a customer-facing interface for clients to request events, view available venues, and see preliminary pricing.
 
 
 ### 3.1.7 User Dashboard
 
-As a Guest, I want to access a personalized dashboard, so that I can view and manage my reservations, billing information, and other relevant details about my stay.
+As a **Guest**, I want to access a personalized dashboard, so that I can view and manage my reservations, billing information, and other relevant details about my stay.
 
-#### Success 
+**Success Criteria:** 
 - Upon login, the Guest is directed to the User Dashboard, displaying current reservation details (room type, check-in/check-out dates, and booking status).
 - The dashboard provides options to update personal information, view billing history, and check available amenities.
 - Users can access a summary of past reservations and provide feedback for completed stays.
 - If the user has no active reservations, the dashboard displays relevant options for making a new reservation.
 
-#### Failure:
+**Failure Criteria:**
 - If the system encounters an error, a message is displayed to the user indicating, "Unable to retrieve dashboard information. Please try again later."
 - In case of unauthorized access attempts, the user is redirected to the login page.
 
