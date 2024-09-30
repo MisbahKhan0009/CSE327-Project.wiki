@@ -313,6 +313,51 @@ We assume that both administrators and guests will be actively engaged with the 
 - If no rooms are selected for comparison, the system will prompt the guest to choose rooms.
 - If rooms have different availability dates, the system will notify the guest of conflicts in room availability.
 
+##3.1.5# User Story: Room Availability and Reservation Management
+
+## Title: Manage Room Availability and Reservations
+
+**As a** hotel manager,  
+**I want** to easily manage room availability and reservations,  
+**so that** I can optimize room occupancy and provide excellent service to my guests.
+
+### Acceptance Criteria:
+1. **View Room Availability:**
+   - The system must display a calendar view of room availability.
+   - Users can filter by date, room type, and occupancy.
+
+2. **Create New Reservations:**
+   - Users can input guest details, check-in and check-out dates, and room preferences.
+   - The system checks availability in real-time before confirming the reservation.
+
+3. **Modify Existing Reservations:**
+   - Users can update guest information, change check-in/check-out dates, or modify room types.
+   - The system must ensure that any changes still comply with availability.
+
+4. **Cancel Reservations:**
+   - Users can easily cancel a reservation, and the room will be marked as available again.
+   - Cancellation policies (e.g., deadlines for free cancellation) are clearly communicated to the user.
+
+5. **Notifications:**
+   - Users receive email or SMS notifications upon booking confirmation, modifications, and cancellations.
+   - Guests should also be notified of any changes to their reservations.
+
+6. **Reporting:**
+   - The system should generate reports on occupancy rates, booking trends, and cancellations for management review.
+
+7. **User Roles:**
+   - Different roles (e.g., admin, front desk staff) have appropriate access levels to manage reservations.
+
+### User Interaction Flow:
+1. The manager logs into the reservation system.
+2. The manager navigates to the availability calendar to check current room status.
+3. Upon identifying an available room, the manager initiates the reservation process by entering guest information.
+4. The system validates the inputs and confirms the reservation, sending a notification to the guest.
+5. If a reservation needs modification, the manager accesses the existing reservation and makes the necessary changes.
+6. For cancellations, the manager selects the reservation and follows the prompts to cancel, ensuring the room becomes available again.
+
+### Conclusion:
+This user story outlines the essential features and interactions needed to effectively manage room availability and reservations. It emphasizes usability for the hotel staff while ensuring a smooth experience for guests.
 
 
 ## 3.2 Non-Functional Requirements
