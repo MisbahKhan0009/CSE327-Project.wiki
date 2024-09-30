@@ -284,30 +284,7 @@ We assume that both administrators and guests will be actively engaged with the 
 # 3 Requirements
 ## 3.1 Functional Requirements
 
-### 3.1.1 Registration and ID Verification
 
-**As a guest or admin**, I want to register on the hotel management system by providing my personal information, including a valid ID, so I can create an account and access the system.
-
-**Success Criteria:**
-- After submitting the registration form (with name, email, password, address, phone number, and ID photo), the system will show the "Terms and Conditions."
-- If the user agrees to the "Terms and Conditions," the registration request will be sent to the admin for approval.
-- A confirmation email will be sent within 72 hours if the admin approves the registration.
-
-**Failure Criteria:**
-- If the admin does not approve, the user will receive a notification with reasons for the rejection.
-- If the user does not agree to the "Terms and Conditions," they will be redirected back to the registration page.
-
-### 3.1.2 User Authentication (Login)
-
-**As a guest or admin**, I want to securely log in to the system so I can access the hotel management features based on my role.
-
-**Success Criteria:**
-- If the user enters valid login credentials, they will be directed to the homepage.
-- Access to the system’s features will be based on their role (guest or admin).
-
-**Failure Criteria:**
-- If the login credentials are incorrect, the system will show an "Invalid user ID or password" message.
-- The user will be redirected back to the login page.
 
 ## 3.2 Non-Functional Requirements
 
