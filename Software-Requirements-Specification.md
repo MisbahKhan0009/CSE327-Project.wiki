@@ -284,9 +284,8 @@ We assume that both administrators and guests will be actively engaged with the 
 # 3 Requirements
 ## 3.1 Functional Requirements
 
-### 3.1.1 Registration # User Story for the Registration Function :
+### 3.1.1 Registration 
 
-## User Story
 As a new user (either a guest or hotel staff), I want to be able to register on the Hotel Management System so that I can create a secure account and gain access to relevant features and services, whether it be for making reservations, managing operations, or accessing hotel services.
 
 ## Functional Requirements
@@ -325,9 +324,8 @@ As a new user (either a guest or hotel staff), I want to be able to register on 
 - Both guests and staff should receive a welcome email after their account is activated, with instructions on how to access their dashboard and available features.
 
 
-### 3.1.2 Login # User Story for the Login Function :
+### 3.1.2 Login
 
-## User Story
 As a user (whether hotel staff, administrator, or guest), I want to securely log in to the Hotel Management System so that I can access my specific dashboard, view information, and perform my assigned tasks based on my role.
 
 ## Functional Requirements
@@ -392,7 +390,7 @@ As a user (whether hotel staff, administrator, or guest), I want to securely log
 
 
 
-## 3.1.5.  Title: Manage Room Availability and Reservations
+## 3.1.5 Manage Room Availability and Reservations
 
 **As a** hotel manager,  
 **I want** to easily manage room availability and reservations,  
@@ -436,7 +434,7 @@ As a user (whether hotel staff, administrator, or guest), I want to securely log
 ### Conclusion:
 This user story outlines the essential features and interactions needed to effectively manage room availability and reservations. It emphasizes usability for the hotel staff while ensuring a smooth experience for guests.
 
-### 3.1.6 # User Story: Event Management :
+### 3.1.6 Event Management :
 
 ## User Story Overview
 As a Hotel Event Coordinator, I want to manage events efficiently within the hotel management system, so that I can ensure seamless planning, execution, and tracking of various events hosted at the hotel.
