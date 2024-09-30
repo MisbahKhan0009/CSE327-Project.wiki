@@ -225,8 +225,8 @@ The Hotel Management System is designed to cater to two primary user classes: Ad
    - **Local Partnerships:** Collaborating with local businesses for eco-friendly products and services.
 
 ### 2.2.10 **Technology Integration**
-    - **Smart Room Features:** Offering tech-savvy rooms with smart controls for lighting, temperature, and entertainment.
-    - **Mobile Apps:** Providing an app for guests to manage bookings, request services, and access information about the hotel.
+   - **Smart Room Features:** Offering tech-savvy rooms with smart controls for lighting, temperature, and entertainment.
+   - **Mobile Apps:** Providing an app for guests to manage bookings, request services, and access information about the hotel.
 
 By focusing on these areas, hotel managers can better meet the diverse needs of their guests, enhance satisfaction, and foster loyalty.
 
