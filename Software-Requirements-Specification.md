@@ -520,6 +520,38 @@ As a Guest, I want to provide feedback on my stay, so that I can share my experi
 - If there is an issue submitting feedback, a message displays: "Unable to submit feedback. Please try again later."
 - Attempts to submit feedback without a valid reservation prompt an alert: "Feedback can only be submitted for completed stays."
 
+## 3.1.10 Billing Function
+
+**User Story:**
+As a hotel manager, I want my concierges to easily calculate the bills of a guest during reservations & checkouts to provide quick service and reduce wait times. Also be able to refund reservations, if a guest cancels.
+
+### Success Criteria:
+- The system generates accurate bills with room charges, services, and taxes.
+- The system updates the bill at checkout and provides a final invoice.
+- Refunds for canceled reservations are processed according to hotel policy.
+- All transactions and refunds are logged for record-keeping.
+
+### Failure Criteria:
+- Errors in bill calculation prevent finalization of the invoice until resolved by the concierge.
+- Failed refunds trigger alerts and display error messages.
+- Missing charges prompt the manager or concierge to manually update the bill.
+
+## 3.1.11 Guest Dashboard Function
+
+**User Story:**
+As a guest, I want to use the dashboard to view my reservations, billing details, and access hotel services so I can manage my stay conveniently.
+
+### Success Criteria:
+- Guests can view their current and upcoming reservations via the dashboard.
+- Billing details, including real-time updates for room charges and additional services, are accessible.
+- Guests can pay their final bill directly from the dashboard.
+- Available hotel services (e.g., room service, spa) are listed for booking through the dashboard.
+- Notifications are sent for any reservation changes or cancellations.
+
+### Failure Criteria:
+- If reservations or billing details are missing, the system displays an error and prompts the guest to contact support.
+- If billing details are not updated with new charges, guests are notified to verify charges with the front desk.
+- Service booking failures trigger error messages, prompting guests to retry or contact hotel staff.
 
 ## 3.2 Non-Functional Requirements
 
