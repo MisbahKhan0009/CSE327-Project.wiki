@@ -283,6 +283,35 @@ We assume that both administrators and guests will be actively engaged with the 
 
 # 3 Requirements
 ## 3.1 Functional Requirements
+### 3.1.1 Registration 
+### 3.1.2 Login 
+
+### 3.1.3 Room Reservation
+
+**As a guest**, I want to be able to search for available rooms, select a suitable room, and make a reservation so I can book my stay at the hotel.
+
+**Success Criteria:**
+- The guest can search for rooms based on availability, room type, and price range.
+- Once a room is selected, the guest can provide booking details (check-in date, check-out date, number of guests) and submit the reservation.
+- The system will confirm the reservation and display the booking summary with a confirmation number.
+- The guest will receive a confirmation email with reservation details.
+
+**Failure Criteria:**
+- If the room is not available for the selected dates, the system will display a message indicating that no rooms are available.
+- If the booking details are incomplete, the system will prompt the guest to fill in the missing information before proceeding.
+
+### 3.1.4 Room Comparison
+
+**As a guest**, I want to compare different rooms based on features, prices, and availability so I can choose the best option for my stay.
+
+**Success Criteria:**
+- The guest can select multiple rooms and view a side-by-side comparison of their features (e.g., room size, amenities, price).
+- The system will display the availability and pricing of each selected room for the chosen dates.
+- The guest can directly proceed to book a room from the comparison page.
+
+**Failure Criteria:**
+- If no rooms are selected for comparison, the system will prompt the guest to choose rooms.
+- If rooms have different availability dates, the system will notify the guest of conflicts in room availability.
 
 
 
