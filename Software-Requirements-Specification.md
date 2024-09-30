@@ -550,7 +550,7 @@ As a Guest, I want to provide feedback on my stay, so that I can share my experi
 - If there is an issue submitting feedback, a message displays: "Unable to submit feedback. Please try again later."
 - Attempts to submit feedback without a valid reservation prompt an alert: "Feedback can only be submitted for completed stays."
 
-## 3.1.10 Billing Function
+### 3.1.10 Billing Function
 
 
 As a hotel manager, I want my concierges to easily calculate the bills of a guest during reservations & checkouts to provide quick service and reduce wait times. Also be able to refund reservations, if a guest cancels.
@@ -566,7 +566,7 @@ As a hotel manager, I want my concierges to easily calculate the bills of a gues
 - Failed refunds trigger alerts and display error messages.
 - Missing charges prompt the manager or concierge to manually update the bill.
 
-## 3.1.11 Admin Dashboard
+### 3.1.11 Admin Dashboard
 
 **As a hotel manager,**  I want to see all available rooms, guest reservations, make refunds, check-in times, check-out times, and all payments done,  so that I can efficiently manage guest stays, process payments, and handle refunds.
 
