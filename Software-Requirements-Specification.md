@@ -1,3 +1,4 @@
+
 ![NSU Logo](https://i.ibb.co.com/gVNMdYy/North-South-University-01.png)
 
 ***
@@ -24,9 +25,9 @@
 
 
 ***
-#Othiti Introduction and Intended audience 
 
-# 1 Introduction
+
+# 1. Introduction
 
 ## 1.1 Purpose
 
@@ -130,17 +131,15 @@ The "Othiti" hotel management system is a robust, integrated platform designed s
 - **Improve Customer Satisfaction**: Enhance the guest experience through personalized services and efficient handling of requests and complaints.
 - **Support Business Growth**: Provide a scalable solution that adapts to the evolving needs of the hotel and supports future expansion.
 
-### 1.4.4
-#### Short-Term Goals (1-2 Years)
+### 1.4.4  Goals
+**Short-Term Goals (1-2 Years)**
 - Successfully launch the "Othiti" system in selected hotel locations and gather user feedback.
 - Achieve a 20% reduction in operational costs through automation and efficiency improvements.
 
-#### Long-Term Goals (3-5 Years)
+**Long-Term Goals (3-5 Years)**
 - Expand the system's capabilities with advanced features such as AI-driven analytics and third-party integrations.
 - Establish "Othiti" as a leading hotel management system in the market, achieving a 30% market share within the hospitality sector.
 
-
----
 
 ## 1.5 Risk Definitions
 
@@ -166,7 +165,7 @@ Risk that unreliable internet connectivity may disrupt access to the system, aff
 
 ---
 
-# 2 Overall Description
+# 2. Overall Description
 
 ## 2.1 User Classes and Characteristics
 
@@ -261,7 +260,7 @@ The operating environment of hotel management encompasses various factors that i
 ### 2.3.7 Sustainability Practices
 - **Eco-Friendly Initiatives:** Implementing green practices to reduce environmental impact.
 - **Community Engagement:** Supporting local communities and sourcing products locally.
-+
+
 ### 2.3.8 Global Factors
 - **Travel Restrictions:** Impact of global events (e.g., pandemics) on travel and tourism.
 - **Cultural Exchange:** Opportunities for international guests to experience local culture.
@@ -273,24 +272,66 @@ The operating environment of hotel management encompasses various factors that i
 Understanding and adapting to these factors is crucial for effective hotel management, ensuring both operational efficiency and guest satisfaction.
 
 ## 2.4 Constraints
+We have some constrains in this project. Such as:
 
-Planning a scalable solution for the hotel, so it will be able to perform all tasks when the guest number is larger than expected. Also, we need to choose a perfect database and platform to ensure smooth performance. It is not possible to work on the website while it is in production, nor is it feasible to take it down from production at any time. Therefore, we need to complete the website on time. We must carefully manage our funds, as they are limited, ensuring proper allocation for development, hosting, and marketing. Furthermore, developers need access to all necessary hardware and software support to work effectively on the project.
+- **Planning a scalable solution for the hotel:**
+  - Ensure it can handle larger-than-expected guest numbers.
+  
+- **Choosing the right database and platform:**
+  - Prioritize smooth performance.
+
+- **Website management constraints:**
+  - Cannot work on the website while in production.
+  - Cannot take the website down from production at any time.
+  - Need to complete the website on time.
+
+- **Budget management:**
+  - Funds are limited.
+  - Ensure proper allocation for development, hosting, and marketing.
+
+- **Developer support:**
+  - Provide access to all necessary hardware and software.
+  - Ensure developers can work effectively on the project.
+
 
 
 ## 2.5 Assumptions
+As we will work on a web-based project, we are assuming some facts:
+- **User engagement assumptions:**
+  - Both administrators and guests will actively engage with the platform.
+  - Tasks include:
+    - Managing bookings
+    - Checking room availability
+    - Handling transactions
 
-We assume that both administrators and guests will be actively engaged with the platform, performing tasks such as managing bookings, checking room availability, and handling transactions. It is expected that guests will have a basic understanding of how to navigate the system for tasks like making reservations and managing their stay, and that administrators will possess the necessary skills and authority to manage the system efficiently. We also assume that the Software Requirements Specification (SRS) has been designed to meet the specific needs of all stakeholders involved in the project, including developers, testers, administrators, and guests. Finally, we assume that all users will have reliable internet connectivity and access to a browser on their devices for the smooth operation of the system.
+- **Guest proficiency:**
+  - Guests are expected to have a basic understanding of system navigation for:
+    - Making reservations
+    - Managing their stay
 
-# 3 Requirements
+- **Administrator capabilities:**
+  - Administrators should possess the necessary skills and authority to manage the system efficiently.
+
+- **Software Requirements Specification (SRS):**
+  - Designed to meet the specific needs of all stakeholders, including:
+    - Developers
+    - Testers
+    - Administrators
+    - Guests
+
+- **User connectivity:**
+  - All users will have reliable internet connectivity.
+  - Access to a browser on their devices is essential for smooth system operation.
+
+# 3. Requirements
+
 ## 3.1 Functional Requirements
 
 ### 3.1.1 Registration 
 
 As a new user (either a guest or hotel staff), I want to be able to register on the Hotel Management System so that I can create a secure account and gain access to relevant features and services, whether it be for making reservations, managing operations, or accessing hotel services.
 
-## Functional Requirements
-
-### 1. Account Creation (Guests and Staff)
+**Account Creation (Guests and Staff)**
 - The system must provide a registration form where new users can input their required information:
   - **For guests**: Name, email, phone number, address, password, and optional preferences (e.g., preferred room type).
   - **For staff**: Name, role (e.g., front desk, housekeeping), employee ID, email, phone number, and password.
@@ -298,26 +339,26 @@ As a new user (either a guest or hotel staff), I want to be able to register on 
 - After validation, the system will create a unique user account with a unique User ID stored in the database.
 - An email with a confirmation link must be sent to the user’s registered email address to verify the account.
 
-### 2. Email Verification
+**Email Verification**
 - After registration, the system must send a verification email to the user’s provided email address.
 - The user must click on the verification link to confirm the registration. The account should remain inactive until the email is verified.
 - A confirmation message must appear once the user successfully verifies their account.
 
-### 3. Password Requirements
+**Password Requirements**
 - The system must enforce strong password rules during registration:
   - At least 8 characters long.
   - Contain both uppercase and lowercase letters, numbers, and at least one special character.
 - The system should provide password strength feedback to users as they enter their password (e.g., weak, strong).
 
-### 4. Staff Registration Approval Process
+**Staff Registration Approval Process**
 - Hotel administrators must be able to approve or reject new staff registration requests. Once a staff member completes the registration process, their account must remain in a pending status until approved.
 - Administrators should receive a notification when a new staff member registers.
 
-### 5. Error Handling
+**Error Handling**
 - The system should provide error messages for incorrect or missing information during registration (e.g., "email is invalid" or "password is too weak").
 - If the user tries to register with an already existing email, the system must notify the user that the email is already in use.
 
-### 6. Account Activation and Notifications
+**Account Activation and Notifications**
 - Once the registration is successful and verified:
   - The user should be able to log in immediately with their credentials (for guests).
   - For staff, their account will remain pending until an administrator activates it.
@@ -326,37 +367,37 @@ As a new user (either a guest or hotel staff), I want to be able to register on 
 
 ### 3.1.2 Login
 
-As a user (whether hotel staff, administrator, or guest), I want to securely log in to the Hotel Management System so that I can access my specific dashboard, view information, and perform my assigned tasks based on my role.
+As a **user** (whether hotel staff, administrator, or guest), I want to securely log in to the Hotel Management System so that I can access my specific dashboard, view information, and perform my assigned tasks based on my role.
 
-## Functional Requirements
 
-### 1. User Authentication
+
+**User Authentication**
 - The system must provide a secure login page where users enter their username and password.
 - The system should authenticate users by checking the credentials against the stored user data in the database.
 - Users should be given the option to reset their password in case they forget it by providing a registered email address or phone number.
 
-### 2. Role-Based Access Control (RBAC)
+**Role-Based Access Control (RBAC)**
 - Upon successful login, users must be directed to their role-specific dashboard (e.g., administrators, front desk staff, guests, housekeeping, etc.).
 - The system must restrict access to specific features and data based on the user’s role. For example:
   - Hotel Administrators can access all modules (reservations, billing, reports, etc.).
   - Guests can only access their reservation and billing details.
   - Housekeeping can only view room statuses and updates.
 
-### 3. Session Management
+**Session Management**
 - The system must maintain a user’s session for a set duration (e.g., 30 minutes) after login, ensuring that they remain logged in without re-authenticating during that time unless manually logged out.
 - The system must automatically log out users after a period of inactivity (configurable).
 
-### 4. Multi-Factor Authentication (Optional for High-Security Systems)
+**Multi-Factor Authentication (Optional for High-Security Systems)**
 - To increase security, the system should support multi-factor authentication (MFA) where users are required to enter a one-time password (OTP) sent to their registered phone or email in addition to their username and password.
 
-### 5. Login Attempt Restrictions
+**Login Attempt Restrictions**
 - The system must lock the account after five failed login attempts within a set period (e.g., 15 minutes) and prompt the user to either wait for a specific time or reset their password.
 - An admin must be notified if there are repeated failed login attempts on sensitive accounts (e.g., administrators or managers).
 
-### 6. Forgot Password Functionality
+**Forgot Password Functionality**
 - The user must be able to recover their account via an email-based password recovery process or a security question, ensuring the ability to reset their password without contacting support.
 
-### 7. Logout Option
+**Logout Option**
 - Users must be able to log out manually from any page via a visible logout button.
 - Upon logout, the system should terminate the user session and redirect them to the login page.
 
@@ -392,9 +433,7 @@ As a user (whether hotel staff, administrator, or guest), I want to securely log
 
 ## 3.1.5 Manage Room Availability and Reservations
 
-**As a** hotel manager,  
-**I want** to easily manage room availability and reservations,  
-**so that** I can optimize room occupancy and provide excellent service to my guests.
+As a **hotel manager**,   want to easily manage room availability and reservations,   so that, I can optimize room occupancy and provide excellent service to my guests.
 
 ### Acceptance Criteria:
 1. **View Room Availability:**
@@ -431,17 +470,10 @@ As a user (whether hotel staff, administrator, or guest), I want to securely log
 5. If a reservation needs modification, the manager accesses the existing reservation and makes the necessary changes.
 6. For cancellations, the manager selects the reservation and follows the prompts to cancel, ensuring the room becomes available again.
 
-### Conclusion:
-This user story outlines the essential features and interactions needed to effectively manage room availability and reservations. It emphasizes usability for the hotel staff while ensuring a smooth experience for guests.
 
-### 3.1.6 Event Management :
 
-## User Story Overview
-As a Hotel Event Coordinator, I want to manage events efficiently within the hotel management system, so that I can ensure seamless planning, execution, and tracking of various events hosted at the hotel.
-
-## Functional Requirements
-
-### 1. Event Creation and Management
+### 3.1.6 Event Management 
+#### 1. Event Creation and Management
 - The system must allow the event coordinator to create new events, including fields for:
   - Event name
   - Date
@@ -452,24 +484,24 @@ As a Hotel Event Coordinator, I want to manage events efficiently within the hot
   - Special requirements (e.g., catering, audiovisual)
 - The coordinator should be able to edit and delete existing events.
 
-### 2. Venue Management
+#### 2. Venue Management
 - The system should enable the coordinator to select available venues within the hotel for each event.
 - It must check the venue's availability based on the event date and time.
 
-### 3. Resource Allocation
+#### 3. Resource Allocation
 - The system must allow the coordinator to allocate resources (e.g., staff, equipment) to each event.
 - It should provide an overview of resource availability and potential conflicts.
 
-### 4. Budget Management
+#### 4. Budget Management
 - The system must include a budgeting tool to help the coordinator estimate costs related to each event, including venue rental, catering, and additional services.
 
-### 5. Notifications and Reminders
+#### 5. Notifications and Reminders
 - The system should send automated notifications and reminders to relevant staff about upcoming events, changes, or additional requirements.
 
-### 6. Reporting and Analytics
+#### 6. Reporting and Analytics
 - The system must generate reports on past events, including attendance, revenue, and customer feedback, to inform future planning.
 
-### 7. Customer Interface
+#### 7. Customer Interface
 - The system should provide a customer-facing interface for clients to request events, view available venues, and see preliminary pricing.
 
 
@@ -477,7 +509,7 @@ As a Hotel Event Coordinator, I want to manage events efficiently within the hot
 
 As a Guest, I want to access a personalized dashboard, so that I can view and manage my reservations, billing information, and other relevant details about my stay.
 
-#### Success:
+#### Success 
 - Upon login, the Guest is directed to the User Dashboard, displaying current reservation details (room type, check-in/check-out dates, and booking status).
 - The dashboard provides options to update personal information, view billing history, and check available amenities.
 - Users can access a summary of past reservations and provide feedback for completed stays.
@@ -493,68 +525,66 @@ As a Guest, I want to access a personalized dashboard, so that I can view and ma
 
 As an Admin, I want to manage hotel amenities, so that guests can access up-to-date information about available amenities during their stay.
 
-#### Success:
+**Success Criteria:**
 - Admin can add, edit, or remove amenities through the admin dashboard, ensuring guests have access to accurate information.
 - The system displays all available amenities, including descriptions, images, and availability status, in the user dashboard.
 - Changes made by the Admin are immediately reflected on the guest-facing side, ensuring real-time updates.
 
-#### Failure:
+**Failure Criteria:**
 - If an error occurs during the updating of amenities, the system displays a notification: "Error updating amenities. Please try again."
 - Unauthorized attempts to access the amenities management feature result in the user being redirected to the login page.
 
----
+
 
 ### 3.1.9 User Feedback
 
 As a Guest, I want to provide feedback on my stay, so that I can share my experience and help the hotel improve its services.
 
-#### Success:
+**Success Criteria:**
 - Guests can access a feedback form through the User Dashboard, allowing them to rate different aspects of their stay (room cleanliness, staff service, amenities) using a star-rating system.
 - Guests can submit additional comments or suggestions through a text box.
 - Feedback submitted by guests is stored in the system and accessible by the Admin for review and service improvement.
 - The system confirms successful submission of feedback with a message: "Thank you for your feedback."
 
-#### Failure:
+**Failure Criteria:**
 - If there is an issue submitting feedback, a message displays: "Unable to submit feedback. Please try again later."
 - Attempts to submit feedback without a valid reservation prompt an alert: "Feedback can only be submitted for completed stays."
 
 ## 3.1.10 Billing Function
 
-**User Story:**
+
 As a hotel manager, I want my concierges to easily calculate the bills of a guest during reservations & checkouts to provide quick service and reduce wait times. Also be able to refund reservations, if a guest cancels.
 
-### Success Criteria:
+**Success Criteria:**
 - The system generates accurate bills with room charges, services, and taxes.
 - The system updates the bill at checkout and provides a final invoice.
 - Refunds for canceled reservations are processed according to hotel policy.
 - All transactions and refunds are logged for record-keeping.
 
-### Failure Criteria:
+**Failure Criteria:**
 - Errors in bill calculation prevent finalization of the invoice until resolved by the concierge.
 - Failed refunds trigger alerts and display error messages.
 - Missing charges prompt the manager or concierge to manually update the bill.
 
 ## 3.1.11 Admin Dashboard
 
-**As a hotel manager,**  
-I want to see all available rooms, guest reservations, make refunds, check-in times, check-out times, and all payments done,  
-**so that** I can efficiently manage guest stays, process payments, and handle refunds.
+**As a hotel manager,**  I want to see all available rooms, guest reservations, make refunds, check-in times, check-out times, and all payments done,  so that I can efficiently manage guest stays, process payments, and handle refunds.
 
 ---
 
-### Success Criteria:
+**Success Criteria:**
 
-### 1. Comprehensive Room and Reservation Overview:
+**1. Comprehensive Room and Reservation Overview:**
 - The admin dashboard displays:
   - All available and occupied rooms with real-time status updates.
   - Current and future guest reservations, with check-in and check-out details.
   - Occupancy rates and room availability trends to help with planning.
 
-### 2. Real-time Check-in/Check-out Information:
+**2. Real-time Check-in/Check-out Information:**
 - The system updates guest check-in and check-out statuses in real-time, allowing the manager to track the current occupancy.
 - Notifications are triggered for upcoming check-ins or check-outs, helping the manager monitor guest activity.
 
-### 3. Payment and Refund Processing:
+**3. Payment and Refund Processing:**
 - The dashboard provides a detailed overview of all payments made, including:
   - Payment statuses (completed, pending, or failed).
   - Methods of payment (e.g., credit card, cash).
@@ -562,31 +592,30 @@ I want to see all available rooms, guest reservations, make refunds, check-in ti
   - Successful, pending, or failed refunds.
   - Real-time updates on refund processing.
 
-### 4. Alerts and Notifications:
+**4. Alerts and Notifications:**
 - Notifications are automatically sent for:
   - Payment failures or overdue balances that require attention.
   - Refund processing errors or success confirmations.
   - Any system errors affecting room availability or guest reservation data.
 
 ---
+**Failure Criteria:**
 
-### Failure Criteria:
-
-### 1. Incorrect Room Availability or Reservation Data:
+**1. Incorrect Room Availability or Reservation Data:**
 - If room availability or reservation data is incorrect or outdated, the system should:
   - Display a clear error message.
   - Prompt the manager to refresh or contact IT support for resolution.
 
-### 2. Payment or Refund Errors:
+** 2. Payment or Refund Errors:**
 - If there are issues with payment or refund processing (e.g., incorrect amounts, failed transactions), the system should:
   - Trigger an error notification with the specific issue.
   - Provide guidance on manual verification or reprocessing the payment or refund.
 
-### 3. Delayed Real-time Updates:
+**3. Delayed Real-time Updates:**
 - If guest check-in/check-out times or payment statuses are not updated in real time, the system should:
   - Notify the manager immediately, recommending manual verification or troubleshooting.
 
-### 4. System Failure for Refund Processing:
+**4. System Failure for Refund Processing:**
 - If refund requests fail or do not reflect correctly, the system should:
   - Send an error alert to the manager with details on the issue.
   - Advise reattempting the refund or contacting IT support for assistance.
