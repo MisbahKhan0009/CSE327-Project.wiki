@@ -261,7 +261,7 @@ The operating environment of hotel management encompasses various factors that i
 ### 2.3.7 Sustainability Practices
 - **Eco-Friendly Initiatives:** Implementing green practices to reduce environmental impact.
 - **Community Engagement:** Supporting local communities and sourcing products locally.
-
++
 ### 2.3.8 Global Factors
 - **Travel Restrictions:** Impact of global events (e.g., pandemics) on travel and tourism.
 - **Cultural Exchange:** Opportunities for international guests to experience local culture.
@@ -276,11 +276,44 @@ Understanding and adapting to these factors is crucial for effective hotel manag
 
 Planning a scalable solution for the hotel, so it will be able to perform all tasks when the guest number is larger than expected. Also, we need to choose a perfect database and platform to ensure smooth performance. It is not possible to work on the website while it is in production, nor is it feasible to take it down from production at any time. Therefore, we need to complete the website on time. We must carefully manage our funds, as they are limited, ensuring proper allocation for development, hosting, and marketing. Furthermore, developers need access to all necessary hardware and software support to work effectively on the project.
 
-***
 
 ## 2.5 Assumptions
 
 We assume that both administrators and guests will be actively engaged with the platform, performing tasks such as managing bookings, checking room availability, and handling transactions. It is expected that guests will have a basic understanding of how to navigate the system for tasks like making reservations and managing their stay, and that administrators will possess the necessary skills and authority to manage the system efficiently. We also assume that the Software Requirements Specification (SRS) has been designed to meet the specific needs of all stakeholders involved in the project, including developers, testers, administrators, and guests. Finally, we assume that all users will have reliable internet connectivity and access to a browser on their devices for the smooth operation of the system.
 
+# 3 Requirements
+## 3.1 Functional Requirements 
 
+## 3.2 Non-Functional Requirements
+
+### 3.2.1 Performance Requirements
+
+1. **Speed**: The hotel management system should respond to actions (like making a booking or checking availability) within 2-3 seconds to ensure smooth operation.
+2. **Handling Busy Times**: The system should be able to handle more users during busy periods (like holidays or special events) without slowing down or crashing.
+
+### 3.2.2 Security Requirements
+
+1. **Protecting Data**: The system must keep all customer information (like names, addresses, and payment details) safe from hackers and unauthorized access.
+2. **Access Control**: Only authorized staff should be able to access sensitive information or make important changes in the system.
+3. **Record Keeping**: The system should keep a log of all important activities (like bookings, payments, and cancellations) for at least 6 months to help track any issues.
+
+### 3.2.3 Usability Requirements
+
+1. **Easy to Use**: The system should be simple and intuitive so that hotel staff can quickly learn to use it without extensive training.
+2. **Mobile Access**: The system should work well on tablets and smartphones, allowing hotel staff to manage bookings and check-ins on the go.
+
+### 3.2.4 Reliability Requirements
+
+1. **Backup and Recovery**: The system should automatically back up important data regularly and be able to recover within an hour if there’s a problem.
+2. **System Availability**: The system should be reliable and work at least 99.95% of the time, minimizing any downtime.
+
+### 3.2.5 Legal and Compliance Requirements
+
+1. **Data Privacy**: The system must follow data privacy laws like GDPR, ensuring that customers can request their data be updated or deleted when needed.
+2. **Payment Security**: All payments processed through the system must comply with security standards to protect customers' financial information.
+
+### 3.2.6 Maintainability Requirements
+
+1. **Easy to Update**: The system should be designed in a way that makes it easy to update or improve individual parts (like the booking feature) without affecting the whole system.
+2. **Error Reporting**: The system should be able to detect problems and alert staff, allowing quick fixes to prevent major issues.
 ***
