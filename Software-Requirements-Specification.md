@@ -534,22 +534,62 @@ As a hotel manager, I want my concierges to easily calculate the bills of a gues
 - Failed refunds trigger alerts and display error messages.
 - Missing charges prompt the manager or concierge to manually update the bill.
 
-## 3.1.11 Guest Dashboard Function
+## 3.1.11 Admin Dashboard
 
-**User Story:**
-As a guest, I want to use the dashboard to view my reservations, billing details, and access hotel services so I can manage my stay conveniently.
+**As a hotel manager,**  
+I want to see all available rooms, guest reservations, make refunds, check-in times, check-out times, and all payments done,  
+**so that** I can efficiently manage guest stays, process payments, and handle refunds.
+
+---
 
 ### Success Criteria:
-- Guests can view their current and upcoming reservations via the dashboard.
-- Billing details, including real-time updates for room charges and additional services, are accessible.
-- Guests can pay their final bill directly from the dashboard.
-- Available hotel services (e.g., room service, spa) are listed for booking through the dashboard.
-- Notifications are sent for any reservation changes or cancellations.
+
+### 1. Comprehensive Room and Reservation Overview:
+- The admin dashboard displays:
+  - All available and occupied rooms with real-time status updates.
+  - Current and future guest reservations, with check-in and check-out details.
+  - Occupancy rates and room availability trends to help with planning.
+
+### 2. Real-time Check-in/Check-out Information:
+- The system updates guest check-in and check-out statuses in real-time, allowing the manager to track the current occupancy.
+- Notifications are triggered for upcoming check-ins or check-outs, helping the manager monitor guest activity.
+
+### 3. Payment and Refund Processing:
+- The dashboard provides a detailed overview of all payments made, including:
+  - Payment statuses (completed, pending, or failed).
+  - Methods of payment (e.g., credit card, cash).
+- Refunds can be initiated directly from the dashboard, with an audit trail showing:
+  - Successful, pending, or failed refunds.
+  - Real-time updates on refund processing.
+
+### 4. Alerts and Notifications:
+- Notifications are automatically sent for:
+  - Payment failures or overdue balances that require attention.
+  - Refund processing errors or success confirmations.
+  - Any system errors affecting room availability or guest reservation data.
+
+---
 
 ### Failure Criteria:
-- If reservations or billing details are missing, the system displays an error and prompts the guest to contact support.
-- If billing details are not updated with new charges, guests are notified to verify charges with the front desk.
-- Service booking failures trigger error messages, prompting guests to retry or contact hotel staff.
+
+### 1. Incorrect Room Availability or Reservation Data:
+- If room availability or reservation data is incorrect or outdated, the system should:
+  - Display a clear error message.
+  - Prompt the manager to refresh or contact IT support for resolution.
+
+### 2. Payment or Refund Errors:
+- If there are issues with payment or refund processing (e.g., incorrect amounts, failed transactions), the system should:
+  - Trigger an error notification with the specific issue.
+  - Provide guidance on manual verification or reprocessing the payment or refund.
+
+### 3. Delayed Real-time Updates:
+- If guest check-in/check-out times or payment statuses are not updated in real time, the system should:
+  - Notify the manager immediately, recommending manual verification or troubleshooting.
+
+### 4. System Failure for Refund Processing:
+- If refund requests fail or do not reflect correctly, the system should:
+  - Send an error alert to the manager with details on the issue.
+  - Advise reattempting the refund or contacting IT support for assistance.
 
 ## 3.2 Non-Functional Requirements
 
