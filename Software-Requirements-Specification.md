@@ -313,9 +313,9 @@ We assume that both administrators and guests will be actively engaged with the 
 - If no rooms are selected for comparison, the system will prompt the guest to choose rooms.
 - If rooms have different availability dates, the system will notify the guest of conflicts in room availability.
 
-##3.1.5# User Story: Room Availability and Reservation Management
 
-## Title: Manage Room Availability and Reservations
+
+## 3.1.5.  Title: Manage Room Availability and Reservations
 
 **As a** hotel manager,  
 **I want** to easily manage room availability and reservations,  
