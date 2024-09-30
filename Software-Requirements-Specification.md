@@ -431,7 +431,7 @@ As a **user** (whether hotel staff, administrator, or guest), I want to securely
 
 
 
-## 3.1.5 Manage Room Availability and Reservations
+### 3.1.5 Manage Room Availability and Reservations
 
 As a **hotel manager**,   want to easily manage room availability and reservations,   so that, I can optimize room occupancy and provide excellent service to my guests.
 
@@ -488,7 +488,7 @@ As a **hotel manager**,   want to easily manage room availability and reservatio
 - The system should enable the coordinator to select available venues within the hotel for each event.
 - It must check the venue's availability based on the event date and time.
 
-#### 3. Resource Allocation
+**3. Resource Allocation**
 - The system must allow the coordinator to allocate resources (e.g., staff, equipment) to each event.
 - It should provide an overview of resource availability and potential conflicts.
 
