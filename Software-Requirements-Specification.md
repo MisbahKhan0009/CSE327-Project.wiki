@@ -30,7 +30,7 @@
 
 ## 1.1 Purpose
 
-This document discusses Software Requirements for “Othiti,” a hotel management system for the Bangladeshi hospitality industry. "Othiti" can double as a booking and advertising engine, allowing hotels to easily manage guest reservations, check-ins and check-outs, room availability, and billings. On the other hand, “Othiti” will also allow guests to check room availability, select dates, and make reservations directly through the site. Additionally, it can attract new guests by showcasing all its services, facilities, and amenities.
+This document discusses Software Requirements for “Othiti”, a hotel management system for the Bangladeshi hospitality industry. This is aimed at anyone in the industry who wants to easily manage guest reservations, check-ins and check-outs, room availability, and billings while showcasing their services. “Othiti” reduces wait times for guests to receive service, increases guest handling capacity, and increases staff efficiency. Unlike traditional systems, “Othiti” will also allow guests to check room availability, select dates, and make reservations directly through the site. Additionally, it can attract new guests by showcasing all its services, facilities, and amenities. 
 
 This system is designed to make life easier for hotel staff and speed up the booking process for hotel guests. It plans to achieve this by digitizing and automating the process of room allocations, reservations, billings, and feedback collection from customers (to better the customer experience). “Othiti” exists to ease service in hotels worldwide by removing the day-to-day hassles and frictions in their systems so they can do what they do best: host guests.
 
