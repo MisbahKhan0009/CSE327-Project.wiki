@@ -283,7 +283,47 @@ We assume that both administrators and guests will be actively engaged with the 
 
 # 3 Requirements
 ## 3.1 Functional Requirements
-### 3.1.1 Registration 
+
+### 3.1.1 Registration # User Story for the Registration Function :
+
+## User Story
+As a new user (either a guest or hotel staff), I want to be able to register on the Hotel Management System so that I can create a secure account and gain access to relevant features and services, whether it be for making reservations, managing operations, or accessing hotel services.
+
+## Functional Requirements
+
+### 1. Account Creation (Guests and Staff)
+- The system must provide a registration form where new users can input their required information:
+  - **For guests**: Name, email, phone number, address, password, and optional preferences (e.g., preferred room type).
+  - **For staff**: Name, role (e.g., front desk, housekeeping), employee ID, email, phone number, and password.
+- Upon submission, the system must validate the information to ensure the required fields are filled in correctly.
+- After validation, the system will create a unique user account with a unique User ID stored in the database.
+- An email with a confirmation link must be sent to the user’s registered email address to verify the account.
+
+### 2. Email Verification
+- After registration, the system must send a verification email to the user’s provided email address.
+- The user must click on the verification link to confirm the registration. The account should remain inactive until the email is verified.
+- A confirmation message must appear once the user successfully verifies their account.
+
+### 3. Password Requirements
+- The system must enforce strong password rules during registration:
+  - At least 8 characters long.
+  - Contain both uppercase and lowercase letters, numbers, and at least one special character.
+- The system should provide password strength feedback to users as they enter their password (e.g., weak, strong).
+
+### 4. Staff Registration Approval Process
+- Hotel administrators must be able to approve or reject new staff registration requests. Once a staff member completes the registration process, their account must remain in a pending status until approved.
+- Administrators should receive a notification when a new staff member registers.
+
+### 5. Error Handling
+- The system should provide error messages for incorrect or missing information during registration (e.g., "email is invalid" or "password is too weak").
+- If the user tries to register with an already existing email, the system must notify the user that the email is already in use.
+
+### 6. Account Activation and Notifications
+- Once the registration is successful and verified:
+  - The user should be able to log in immediately with their credentials (for guests).
+  - For staff, their account will remain pending until an administrator activates it.
+- Both guests and staff should receive a welcome email after their account is activated, with instructions on how to access their dashboard and available features.
+
 
 ### 3.1.2 Login # User Story for the Login Function :
 
