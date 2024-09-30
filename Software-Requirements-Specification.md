@@ -436,6 +436,44 @@ As a user (whether hotel staff, administrator, or guest), I want to securely log
 ### Conclusion:
 This user story outlines the essential features and interactions needed to effectively manage room availability and reservations. It emphasizes usability for the hotel staff while ensuring a smooth experience for guests.
 
+### 3.1.6 # User Story: Event Management :
+
+## User Story Overview
+As a Hotel Event Coordinator, I want to manage events efficiently within the hotel management system, so that I can ensure seamless planning, execution, and tracking of various events hosted at the hotel.
+
+## Functional Requirements
+
+### 1. Event Creation and Management
+- The system must allow the event coordinator to create new events, including fields for:
+  - Event name
+  - Date
+  - Time
+  - Duration
+  - Type
+  - Expected number of attendees
+  - Special requirements (e.g., catering, audiovisual)
+- The coordinator should be able to edit and delete existing events.
+
+### 2. Venue Management
+- The system should enable the coordinator to select available venues within the hotel for each event.
+- It must check the venue's availability based on the event date and time.
+
+### 3. Resource Allocation
+- The system must allow the coordinator to allocate resources (e.g., staff, equipment) to each event.
+- It should provide an overview of resource availability and potential conflicts.
+
+### 4. Budget Management
+- The system must include a budgeting tool to help the coordinator estimate costs related to each event, including venue rental, catering, and additional services.
+
+### 5. Notifications and Reminders
+- The system should send automated notifications and reminders to relevant staff about upcoming events, changes, or additional requirements.
+
+### 6. Reporting and Analytics
+- The system must generate reports on past events, including attendance, revenue, and customer feedback, to inform future planning.
+
+### 7. Customer Interface
+- The system should provide a customer-facing interface for clients to request events, view available venues, and see preliminary pricing.
+
 
 ## 3.2 Non-Functional Requirements
 
