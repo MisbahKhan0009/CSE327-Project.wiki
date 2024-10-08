@@ -13,7 +13,7 @@ First we need to create a javascript file named roomAvailability.js, then we nee
 
 ![](https://i.ibb.co.com/mtQwS9W/Screenshot-2024-10-08-at-9-49-54-PM.png)
 
-***
+
 
 Now we can get our documentation in a folder named Documentation. So we will run:
 ```jsdoc roomAvailability.js -d ./documentation```
@@ -22,7 +22,7 @@ After running this, we will be able to see the documentation generated in the Do
 
 ![](https://i.ibb.co.com/KwY9F95/Screenshot-2024-10-08-at-9-50-18-PM.png)
 
-***
+
 
 Now if we open the details documentation of roomAvailability.js file, we will see this:
 ![](https://i.ibb.co.com/KFwhjrz/Screenshot-2024-10-08-at-9-50-32-PM.png)
