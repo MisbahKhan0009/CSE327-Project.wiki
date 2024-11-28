@@ -12,6 +12,7 @@
 ### List of Decisions:
 - Code merge  
 - Documentation creation  
+- Unit Testing Tool Selection
 
 ### Work Distribution:
 - **Code Merge:** MK and TF  
