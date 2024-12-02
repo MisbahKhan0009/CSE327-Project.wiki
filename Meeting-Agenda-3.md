@@ -27,8 +27,7 @@
 - Decide on contingency plans in case of failed tests.  
 
 ### **Final Demo**  
-- Finalize the merged codebase for the presentation.  
-- Allocate roles for demo preparation (speakers, presenters, and technical support).  
+- Finalize the merged codebase for the presentation.   
 - Confirm the content and sequence of the demo.  
 
 ---  
