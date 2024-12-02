@@ -58,7 +58,7 @@ describe('GET /hello', () => {
   ```bash  
   npm install --save-dev jest supertest  
   ```  
-- Add Jest to your package.json:  
+- Add Jest to package.json:  
   ```json  
   "scripts": {  
     "test": "jest"  
@@ -74,13 +74,13 @@ describe('GET /hello', () => {
 ### **Usage**  
 
 1. **Setup Jest**  
-   Install Jest and add it as a dev dependency in your project.  
+   Install Jest and add it as a dev dependency in project.  
 
 2. **Write Test Cases**  
-   Define your test cases in `.test.js` or `.spec.js` files.  
+   Define test cases in `.test.js` or `.spec.js` files.  
 
 3. **Run Tests**  
-   Use the `npm test` command to execute all test cases in your project.  
+   Use the `npm test` command to execute all test cases in project.  
 
 ---
 
